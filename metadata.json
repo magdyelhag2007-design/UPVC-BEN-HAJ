@@ -1,0 +1,6 @@
+{
+  "name": "UPVC BEN HAJ",
+  "description": "تطبيق احترافي لإدارة تجارة خامات ومستلزمات PVC وUPVC، الأسعار والخصومات، المبيعات والمشتريات، المخزون وحساب الأرباح والخسائر بدقة وتوقيت القاهرة بدون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
